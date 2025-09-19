@@ -1,0 +1,370 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 35px;
+}
+#h-item {
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    padding-top: 13px;
+    font-size: 15px;
+    text-decoration: none;
+    gap: 20px;
+}
+
+#h-item a{
+    text-decoration: none;
+    color: rgb(105, 105, 105);
+}
+
+
+/********************Banner*************************/
+
+
+.banner{
+    display: flex;
+    justify-content: center;
+}
+
+#b-text{
+    margin-right: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-top: 120px;
+}
+#b-text p{
+    color: rgb(172, 169, 169);
+    margin-top: 25px;
+    line-height: 1.5;
+}
+#b-text button{
+   background-color: rgb(69, 152, 247);
+   border: none;
+   margin-top: 30px;
+   padding: 12px 20px;
+   color: white;
+   border-radius: 18px;
+}
+#b-img img{
+    height: 450px;
+    width: 550px;
+}
+
+/*********************Service****************************/
+
+
+.service{
+    margin-top: 150px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#s-text h1{
+   text-align: center;
+}
+#s-text p{
+    margin-top: 40px;
+    text-align: center;
+    line-height: 1.5;
+}
+.s-card{
+    display:grid;
+    grid-template-columns:repeat(3,1fr) ;
+    margin: 70px 140px;
+    gap:50px;
+
+}
+.card{
+    width: 230px;
+    padding: 30px 20px;
+    box-shadow: 0  4px 8px rgb(180, 178, 178);
+    border-radius:  15px;
+    background-color: rgb(252, 248, 242);
+    }
+
+.card h3{
+    margin-top:20px;
+}  
+.card p{
+    font-size: 10px;
+    margin-top: 20px;
+    color: rgb(126, 126, 126);
+    line-height: 1.5;
+}  
+.s-btn{
+    text-align: center;
+}
+#btn{
+  justify-content: center; 
+  border: 2px solid rgb(69, 152, 247);
+  padding: 15px 45px;
+  color:rgb(3, 107, 227) ;
+  font-size: 15px;
+  border-radius: 50px;
+}
+/*********************Lern**************************/
+
+
+.lern{
+ display: flex;
+ font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ margin-top: 170px;
+ margin-left:120px;
+
+}
+
+#l-img img{
+    height: 450px;
+    width: 550px;
+}
+
+#l-text{
+   margin-left: 50px;
+   margin-top: 90px;
+}
+#l-text p{
+   color: rgb(172, 169, 169);
+   margin-top: 30px;
+   line-height: 1.5;
+}
+
+#l-text button{
+    margin-top: 50px;
+}
+
+
+/********************download*************************/
+
+
+.download{
+    display :flex;
+    margin-left: 50px;
+    justify-content: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 170px;
+    margin-left:120px;
+}
+
+#d-text{
+    margin-right: 50px;
+    margin-top: 90px;
+}
+#d-text p{
+    color: rgb(172, 169, 169);
+    margin-top: 30px;
+    line-height: 1.5;
+}
+
+#d-text button{
+    margin-top: 50px;
+}
+
+#d-img img{
+    height: 450px;
+    width: 550px;
+}
+
+
+/*********************Container********************/
+
+.container{
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin: 160px;
+}
+
+.box{
+  background:#5A98F2;
+  color:#fff;
+  padding:50px 170px;
+  border-radius:10px;
+  max-width:700px;
+}
+
+.box h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.content{
+  padding-top: 20px;
+  display:flex;
+  justify-content: center;
+  gap:80px;
+ 
+}
+
+.content p{
+    font-size: 13px;
+    line-height: 1.5;
+
+}
+
+#l-item{
+  display:flex;
+  gap:10px;
+  align-items:center;
+ 
+}
+
+#l-item img{
+  width:80px;
+  height:80px;
+  border: 3px solid#fff;
+  border-radius:50%;
+}
+
+
+
+/***************card*******************/
+
+
+
+
+.all-card {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#card-h h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+
+.card-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+.end-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+
+
+.end-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.end-card h1 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 15px;
+    color: #222;
+}
+
+.end-card p {
+    font-size: 14px;
+    color: rgb(172, 169, 169);
+    margin: 0 15px 15px;
+    line-height: 1.5;
+}
+
+
+.end-card p:last-child {
+    color: #007bff;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+
+}
+
+
+.all-card button{
+    margin-top: 90px;
+}
+
+/***************Footer*****************/
+
+
+.footer {
+  margin-top: 130px;
+  background: linear-gradient(to right, #6a11cb, #2575fc); 
+  color: #fff;
+  padding: 60px 20px;
+  
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+
+.footer-about {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 20px;
+}
+
+.footer-about h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+.footer-about .copyright {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+
+.footer-links {
+  display: flex;
+  flex: 2;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.footer-column {
+  min-width: 150px;
+  margin-bottom: 20px;
+}
+
+.footer-column h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.footer-column ul {
+  list-style: none;
+  
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
